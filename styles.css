@@ -1,0 +1,32 @@
+body{
+    box-sizing: border-box;
+    background-color: hsl(170, 41%, 86%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.grid-container{
+    background-color: white;
+    height: 600px;
+    width: 650px;
+    border: 1px dashed black;
+}
+
+.action{
+    width: 652px;
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    padding: 8px 12px;
+    border-radius: 5px;
+    background-color: #457B9D;
+    color: white;
+    font-size: 15px;
+    border: none;
+    font-weight: 500;
+}
