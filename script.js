@@ -2,12 +2,16 @@ const setDimensions = document.querySelector(".set-dimension");
 const resetBtn = document.querySelector(".reset");
 const gridContainer = document.querySelector(".grid-container");
 const randomRgbBtn = document.querySelector(".random-rgb");
-console.log(randomRgbBtn)
+const sameColorBtn = document.querySelector(".random-off");
 let dimensions = 16;
 let generateRandomColor = false;
 
-randomRgbBtn.addEventListener("click", function(){
+randomRgbBtn.addEventListener("click", () => {
     generateRandomColor = true;
+});
+
+sameColorBtn.addEventListener("click", () => {
+    generateRandomColor = false;
 })
 
 // create a 16x16 grid inside the gridContainer div
