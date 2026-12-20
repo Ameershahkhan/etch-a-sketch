@@ -12,7 +12,7 @@ randomRgbBtn.addEventListener("click", () => {
 
 sameColorBtn.addEventListener("click", () => {
     generateRandomColor = false;
-})
+});
 
 // create a 16x16 grid inside the gridContainer div
 function generateGrid(dimension){
