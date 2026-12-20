@@ -42,3 +42,7 @@ button{
     background-color: #457B9D;
     border: 1px solid black;
 }
+
+.row-container{
+    border: 1px solid black;
+}
