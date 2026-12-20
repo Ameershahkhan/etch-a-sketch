@@ -1,7 +1,14 @@
 const setDimensions = document.querySelector(".set-dimension");
 const resetBtn = document.querySelector(".reset");
 const gridContainer = document.querySelector(".grid-container");
+const randomRgbBtn = document.querySelector(".random-rgb");
+console.log(randomRgbBtn)
 let dimensions = 16;
+let generateRandomColor = false;
+
+randomRgbBtn.addEventListener("click", function(){
+    generateRandomColor = true;
+})
 
 // create a 16x16 grid inside the gridContainer div
 function generateGrid(dimension){
@@ -31,11 +38,16 @@ generateGrid(dimensions);
 
 gridContainer.addEventListener("mouseover", (e) => {
     const targetElement = e.target;
-    const red = Math.floor(Math.random() * 255);
-    const green = Math.floor(Math.random() * 255);
-    const blue = Math.floor(Math.random() * 255);
+    if (generateRandomColor){
+        const red = Math.floor(Math.random() * 255);
+        const green = Math.floor(Math.random() * 255);
+        const blue = Math.floor(Math.random() * 255);
 
-    targetElement.style.backgroundColor = `rgb(${red}, ${green}, ${blue})`;
+        targetElement.style.backgroundColor = `rgb(${red}, ${green}, ${blue})`;
+    }else{
+        targetElement.style.backgroundColor = "#FCFCFF";
+    }
+    
 });
 
 // change the background color back
