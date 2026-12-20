@@ -40,7 +40,7 @@ button{
 /* set initial height and width to the square */
 .square{
     flex: auto;
-    height: 20px;
+    height: 100%;
     width: 20px;
     background-color: #457B9D;
     border: 1px solid black;
@@ -49,5 +49,4 @@ button{
 .row-container{
     flex: 1;
     display: flex;
-    border: 1px solid black;
 }
