@@ -47,8 +47,14 @@ resetBtn.addEventListener("click", () => {
 
 // ask the user for the number
 setDimensions.addEventListener("click", (e) => {
-        let userNumber = +prompt("Enter a number (1-100)");
-        while ( (typeof userNumber !== "number") || userNumber < 0 || userNumber > 100){
+        let userNumber = prompt("Enter a number (1-100)");
+        userNumber = Number(userNumber);
+
+        console.log(userNumber);
+        while ( userNumber === 0 
+            || (!Number.isFinite(userNumber)) 
+            || userNumber < 0 || userNumber > 100
+        ){
             userNumber = +prompt("Please Enter the valid number (1-100)");
         }
         gridContainer.replaceChildren();
