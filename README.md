@@ -2,6 +2,7 @@
 
 A browser-based Etch-A-Sketch grid that allows users to create pixel-style sketches by hovering over the canvas. Built as part of The Odin Project Foundations curriculum.
 
+<img src="sketch.png" style="width:50%; height:auto;">
 ![image](sketch.png)
 
 ## Features
