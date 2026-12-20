@@ -32,5 +32,13 @@ button{
 }
 
 .reset{
-    background-color: rgb(210, 63, 63);
+    background-color: rgb(203, 68, 68);
+}
+
+/* set initial height and width to the square */
+.square{
+    height: 20px;
+    width: 20px;
+    background-color: #457B9D;
+    border: 1px solid black;
 }
