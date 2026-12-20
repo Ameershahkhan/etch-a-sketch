@@ -5,12 +5,12 @@ let dimensions = 16;
 
 // create a 16x16 grid inside the gridContainer div
 function generateGrid(dimension){
-        for(let i = 0; i < dimensions; i++){
+        for(let i = 0; i < dimension; i++){
             // create a div per row
             const rowContainer = document.createElement("div");
             rowContainer.classList.add("row-container");
 
-                for(let j = 0; j < dimensions; j++){
+                for(let j = 0; j < dimension; j++){
                     // create a square and add a class
                     const square = document.createElement("div");
                     square.classList.add("square");
@@ -31,7 +31,11 @@ generateGrid(dimensions);
 
 gridContainer.addEventListener("mouseover", (e) => {
     const targetElement = e.target;
-    targetElement.classList.add("change-bg-of-square");
+    const red = Math.floor(Math.random() * 255);
+    const green = Math.floor(Math.random() * 255);
+    const blue = Math.floor(Math.random() * 255);
+
+    targetElement.style.backgroundColor = `rgb(${red}, ${green}, ${blue})`;
 });
 
 // change the background color back
@@ -39,7 +43,7 @@ gridContainer.addEventListener("mouseover", (e) => {
 resetBtn.addEventListener("click", () => {
     const squareBoxes = document.querySelectorAll(".square");
     squareBoxes.forEach(box => {
-        box.classList.remove("change-bg-of-square");
+        box.style.backgroundColor = "#457B9D";
     });
 
 });
@@ -50,7 +54,7 @@ setDimensions.addEventListener("click", (e) => {
         let userNumber = prompt("Enter a number (1-100)");
         userNumber = Number(userNumber);
 
-        console.log(userNumber);
+    
         while ( userNumber === 0 
             || (!Number.isFinite(userNumber)) 
             || userNumber < 0 || userNumber > 100
