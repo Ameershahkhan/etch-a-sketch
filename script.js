@@ -44,6 +44,7 @@ resetBtn.addEventListener("click", () => {
 
 });
 
+
 // ask the user for the number
 setDimensions.addEventListener("click", (e) => {
         let userNumber = +prompt("Enter a number (1-100)");
